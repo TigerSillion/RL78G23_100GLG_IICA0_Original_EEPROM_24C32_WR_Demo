@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 370" role="img" aria-labelledby="title desc">
+<title id="title">RL78/G23 IICA0 to 24C32</title><desc id="desc">Common ground and two pull-ups to a compatible rail, SCL physical pin 17 and SDA pin 18 to EEPROM. Conceptual, not a PCB schematic.</desc>
+<rect width="840" height="370" rx="16" fill="#f2f7fa"/><g font-family="system-ui,sans-serif" fill="#173746">
+<text x="36" y="43" font-size="23" font-weight="bold">IICA0 ↔ 24C32 · Conceptual wiring / 原理接线</text>
+<rect x="36" y="91" width="234" height="245" rx="10" fill="#ddeaf3" stroke="#2c6e96" stroke-width="2"/>
+<text x="55" y="124" font-size="21" font-weight="bold">RL78/G23</text><text x="55" y="148" font-size="14">R7F100GLGxFB</text>
+<text x="135" y="202" font-size="15">SCLA0 / pin 17</text><text x="135" y="244" font-size="15">SDAA0 / pin 18</text><text x="195" y="310" font-size="15">VSS</text>
+<rect x="570" y="91" width="234" height="245" rx="10" fill="#ecf1df" stroke="#647c32" stroke-width="2"/><text x="595" y="124" font-size="21" font-weight="bold">24C32 EEPROM</text><text x="595" y="150" font-size="14">A2:A0 / WP per datasheet</text><text x="590" y="202" font-size="15">SCL</text><text x="590" y="244" font-size="15">SDA</text><text x="590" y="310" font-size="15">GND</text>
+<g fill="none" stroke="#006d75" stroke-width="3"><path d="M270 196H570M270 238H570"/></g><g fill="none" stroke="#34454e" stroke-width="3"><path d="M270 304H570M347 82H491"/><path d="M371 82v20l-7 5 14 8-14 8 14 8-7 5v60M466 82v20l-7 5 14 8-14 8 14 8-7 5v102"/></g><g fill="#006d75"><circle cx="371" cy="196" r="4"/><circle cx="466" cy="238" r="4"/></g>
+<text x="304" y="73" font-size="15">Compatible I/O rail</text><text x="389" y="116" font-size="13">Pull-ups</text><text x="301" y="321" font-size="13">Common GND</text><text x="36" y="358" font-size="13">Not a PCB schematic / 非原板原理图 • actual rail, resistor values and package to be confirmed</text></g></svg>
