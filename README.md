@@ -8,7 +8,7 @@
 
 ## 1. 先把线接对：两根线，三种不同的地址
 
-![RL78/G23 IICA0 和 EEPROM 原理接线](docs/iica0-wiring.svg)
+![RL78/G23 IICA0 和 EEPROM 原理接线](docs/iica0-wiring-zh.svg)
 
 目标型号是 R7F100GLGxFB、板型 user_board。按芯片选中的物理引脚接线，不要直接认为任何一个板上 I²C 排针都对应这里的 IICA0。
 
@@ -26,7 +26,7 @@
 
 ## 2. 先看一遍完整的总线事务，再读代码
 
-![根据代码画出的三笔事务及理想地址字节时序](docs/iica0-transaction.svg)
+![根据代码画出的三笔事务及理想地址字节时序](docs/iica0-transaction-zh.svg)
 
 每个色块代表一个字节和它的第九个时钟。第一笔写事务，主机发 AE、00、08、20…29，预期 EEPROM 逐字节应答，然后 STOP。STOP 后芯片可能还在内部写入。第二笔发送 AE、00、08 后 STOP，把内部地址指针放回起点；第三笔重新 START，发送 AF，然后从机发出十个字节，主机应答前 9 个，最后一个不应答（NACK），再 STOP。
 
